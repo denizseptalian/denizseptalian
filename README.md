@@ -50,7 +50,11 @@ I am interested in deep learning models that stay useful outside the notebook: d
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-_Recent public activity will appear here after the workflow runs._
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/reference-project-llama2-sft-chatbot](https://github.com/denizseptalian/reference-project-llama2-sft-chatbot).
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/Generate-Barcode-Nomor-TPH-Sawit](https://github.com/denizseptalian/Generate-Barcode-Nomor-TPH-Sawit).
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/QC-buah-Loading-Ramp-PT-SSM](https://github.com/denizseptalian/QC-buah-Loading-Ramp-PT-SSM).
+- Dec 20, 2026: pushed 1 commit to [denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia](https://github.com/denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia).
+- Dec 20, 2026: created a branch in [denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia](https://github.com/denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
