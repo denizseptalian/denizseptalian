@@ -1,0 +1,122 @@
+{
+  "$schema": "./profile.schema.json",
+  "profile": {
+    "name": "Denisa Septalian Alhamda",
+    "username": "denizseptalian",
+    "headline": "ML & Computer Vision Researcher",
+    "affiliation": "Independent researcher",
+    "location": "Indonesia",
+    "status": "Training / Building / Teaching",
+    "about": [
+      "I build machine learning and computer vision systems for real field problems, from oil palm fruit (TBS) ripeness detection to brain MRI and sperm image classification.",
+      "Most of my models ship as small Streamlit or mobile-ready apps (YOLO, RF-DETR, TFLite, ONNX) so the people who need them can actually try them. I also teach private lessons for school and university students."
+    ]
+  },
+  "research": {
+    "primary": "Computer Vision",
+    "direction": "Applied deep learning in the field",
+    "themes": "Oil palm / medical imaging / edge AI",
+    "narrative": "I am interested in deep learning models that stay useful outside the notebook: detecting oil palm fruit ripeness on low-cost devices, explaining medical image predictions with Grad-CAM, and comparing architectures and optimizers with honest evaluation. I also work on spatial data analysis and sentiment analysis for Indonesian text."
+  },
+  "focus": [
+    {
+      "name": "Computer Vision",
+      "description": "Object detection and classification with YOLOv8, YOLO11 and RF-DETR, mostly for oil palm fruit quality control."
+    },
+    {
+      "name": "Medical Imaging",
+      "description": "Brain tumor MRI and sperm morphology classification with EfficientNetV2, ensembles and Grad-CAM."
+    },
+    {
+      "name": "Edge AI",
+      "description": "Exporting models to TFLite and ONNX so they run on phones, browsers and CPU-only machines."
+    },
+    {
+      "name": "Applied ML Apps",
+      "description": "Streamlit tools for fraud detection, sentiment analysis, OCR and plantation field data."
+    }
+  ],
+  "projects": [
+    {
+      "name": "TBS YOLOv8",
+      "url": "https://github.com/denizseptalian/klasifikasiyolov8",
+      "homepage": "",
+      "focus": "Oil palm fruit ripeness detection",
+      "summary": "Detects and counts oil palm fruit by ripeness class with YOLOv8, exported to PyTorch, ONNX and TFLite INT8, wrapped in a Streamlit app.",
+      "heroLabel": "Oil palm ripeness / YOLOv8"
+    },
+    {
+      "name": "RF-DETR Oil Palm",
+      "url": "https://github.com/denizseptalian/OilpalmFruitClasificationRF-DETR",
+      "homepage": "",
+      "focus": "Transformer detector, ONNX runtime",
+      "summary": "Oil palm fruit ripeness classification with an RF-DETR model running on ONNX Runtime in Streamlit.",
+      "heroLabel": "RF-DETR / ONNX"
+    },
+    {
+      "name": "Brain MRI Grad-CAM",
+      "url": "https://github.com/denizseptalian/Clasification-MRI-Image-Enesemble-Learning-Methode",
+      "homepage": "",
+      "focus": "Explainable medical image classification",
+      "summary": "Streamlit app that classifies brain MRI images with EfficientNetV2-S and shows a Grad-CAM heatmap of the regions behind each prediction.",
+      "heroLabel": "Brain MRI / Grad-CAM"
+    },
+    {
+      "name": "ESC-50 on CPU",
+      "url": "https://github.com/denizseptalian/esc50-efficientat-cpu",
+      "homepage": "",
+      "focus": "Tiny audio models without a GPU",
+      "summary": "Environmental sound classification on ESC-50 trained fully on CPU: EfficientAT mn10 reaches 96.55% 5-fold accuracy versus 82.05% for a small CNN trained from scratch.",
+      "heroLabel": "Audio AI / 96.55% on CPU"
+    },
+    {
+      "name": "Slow Internet ID",
+      "url": "https://github.com/denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia",
+      "homepage": "",
+      "focus": "Spatial inequality and early warning",
+      "summary": "Measures mobile download speed disparity across 519 Indonesian regencies and cities with Ookla Open Data, and predicts map tiles likely to become slow next quarter.",
+      "heroLabel": "Spatial ML / Ookla data"
+    },
+    {
+      "name": "Sperm Abnormality",
+      "url": "https://github.com/denizseptalian/Classification-of-Sperm-Abnormality-with-EfficientNetV2-Method-and-Dynamic-Color-Image-Processing",
+      "homepage": "",
+      "focus": "Microscopy image classification",
+      "summary": "Classifies sperm morphology abnormalities from microscope images with EfficientNetV2 and dynamic color image processing.",
+      "heroLabel": "EfficientNetV2 / microscopy"
+    }
+  ],
+  "techStack": [
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "Ultralytics YOLO",
+    "RF-DETR",
+    "OpenCV",
+    "scikit-learn",
+    "XGBoost",
+    "Hugging Face",
+    "Streamlit",
+    "ONNX",
+    "TFLite",
+    "Pandas",
+    "Google Colab"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "value": "denizseptalian",
+      "url": "https://github.com/denizseptalian",
+      "logo": "github",
+      "color": "0B1220"
+    }
+  ],
+  "activity": {
+    "enabled": true,
+    "limit": 6
+  },
+  "appearance": {
+    "palette": "ocean"
+  },
+  "footer": "Training models, shipping small apps, and sharing what works."
+}
