@@ -50,11 +50,12 @@ I am interested in deep learning models that stay useful outside the notebook: d
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Dec 23, 2026: pushed 1 commit to [denizseptalian/reference-project-llama2-sft-chatbot](https://github.com/denizseptalian/reference-project-llama2-sft-chatbot).
-- Dec 23, 2026: pushed 1 commit to [denizseptalian/Generate-Barcode-Nomor-TPH-Sawit](https://github.com/denizseptalian/Generate-Barcode-Nomor-TPH-Sawit).
-- Dec 23, 2026: pushed 1 commit to [denizseptalian/QC-buah-Loading-Ramp-PT-SSM](https://github.com/denizseptalian/QC-buah-Loading-Ramp-PT-SSM).
-- Dec 20, 2026: pushed 1 commit to [denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia](https://github.com/denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia).
-- Dec 20, 2026: created a branch in [denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia](https://github.com/denizseptalian/Predicting-Slow-Mobile-Internet-Locations-and-Analyzing-Interregional-Spatial-Disparity-in-Indonesia).
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/FishClasification-ResNet50-MobilnetV2](https://github.com/denizseptalian/FishClasification-ResNet50-MobilnetV2).
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/Classification-of-Sperm-Abnormality-with-EfficientNetV2-Method-and-Dynamic-Color-Image-Processing](https://github.com/denizseptalian/Classification-of-Sperm-Abnormality-with-EfficientNetV2-Method-and-Dynamic-Color-Image-Processing).
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/ProjectCaptstoneGE](https://github.com/denizseptalian/ProjectCaptstoneGE).
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/OilpalmFruitClasificationRF-DETR](https://github.com/denizseptalian/OilpalmFruitClasificationRF-DETR).
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/Yolo11oilpalm](https://github.com/denizseptalian/Yolo11oilpalm).
+- Dec 23, 2026: pushed 1 commit to [denizseptalian/FraudDetectionTesValidation](https://github.com/denizseptalian/FraudDetectionTesValidation).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
